@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeAlpha_Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="calculator">
+        <form>
+          <div class="display">
+            <!-- Creates a div with class "display" for the calculator screen -->
+            <input type="text" name="display" />
+            <!-- Creates a text input field where the user can see the calculation result (called "display") -->
+          </div>
+
+          <div>
+            <!-- Creates a div to group the first row of calculator buttons -->
+            <input
+              type="button"
+              value="AC"
+              onclick="display.value = ''"
+              class="col"
+            />
+            <!-- Creates a button with value "AC" that clears the display when clicked by setting display value to empty string -->
+
+            <input
+              type="button"
+              value="DE"
+              onclick="display.value = display.value.toString().slice (0, -1)"
+              class="col"
+            />
+            <!-- Creates a button with value "DE" that deletes the last character from the display when clicked -->
+
+            <input
+              type="button"
+              value="."
+              onclick="display.value += '.'"
+              class="col"
+            />
+            <!-- Creates a button with value "." that adds a decimal point to the display when clicked -->
+
+            <input
+              type="button"
+              value="/"
+              onclick="display.value += '/'"
+              class="col"
+            />
+            <!-- Creates a button with value "/" that adds a division operator to the display when clicked -->
+          </div>
+
+          <div>
+            <!-- Creates a div to group the second row of calculator buttons -->
+            <input type="button" value="7" onclick="display.value += '7'" />
+            <!-- Creates a button with value "7" that adds the number 7 to the display when clicked -->
+
+            <input type="button" value="8" onclick="display.value += '8'" />
+            <!-- Creates a button with value "8" that adds the number 8 to the display when clicked -->
+
+            <input type="button" value="9" onclick="display.value += '9'" />
+            <!-- Creates a button with value "9" that adds the number 9 to the display when clicked -->
+
+            <input
+              type="button"
+              value="*"
+              onclick="display.value += '*'"
+              class="col"
+            />
+            <!-- Creates a button with value "*" that adds the multiplication operator to the display when clicked -->
+          </div>
+
+          <div>
+            <!-- Creates a div to group the third row of calculator buttons -->
+            <input type="button" value="4" onclick="display.value += '4'" />
+            <!-- Creates a button with value "4" that adds the number 4 to the display when clicked -->
+
+            <input type="button" value="5" onclick="display.value += '5'" />
+            <!-- Creates a button with value "5" that adds the number 5 to the display when clicked -->
+
+            <input type="button" value="6" onclick="display.value += '6'" />
+            <!-- Creates a button with value "6" that adds the number 6 to the display when clicked -->
+
+            <input
+              type="button"
+              value="-"
+              onclick="display.value += '-'"
+              class="col"
+            />
+            <!-- Creates a button with value "-" that adds the subtraction operator to the display when clicked -->
+          </div>
+
+          <div>
+            <!-- Creates a div to group the fourth row of calculator buttons -->
+            <input type="button" value="1" onclick="display.value += '1'" />
+            <!-- Creates a button with value "1" that adds the number 1 to the display when clicked -->
+
+            <input type="button" value="2" onclick="display.value += '2'" />
+            <!-- Creates a button with value "2" that adds the number 2 to the display when clicked -->
+
+            <input type="button" value="3" onclick="display.value += '3'" />
+            <!-- Creates a button with value "3" that adds the number 3 to the display when clicked -->
+
+            <input
+              type="button"
+              value="+"
+              onclick="display.value += '+'"
+              class="col"
+            />
+            <!-- Creates a button with value "+" that adds the addition operator to the display when clicked -->
+          </div>
+
+          <div>
+            <!-- Creates a div to group the fifth row of calculator buttons -->
+            <input type="button" value="00" onclick="display.value += '00'" />
+            <!-- Creates a button with value "00" that adds "00" to the display when clicked -->
+
+            <input type="button" value="0" onclick="display.value += '0'" />
+            <!-- Creates a button with value "0" that adds the number 0 to the display when clicked -->
+
+            <input
+              type="button"
+              value="="
+              onclick="display.value = eval(display.value)"
+              class="equal col"
+               />
+            <!-- Creates a button with value "=" that evaluates the expression in the display when clicked using JavaScript's eval() function -->
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

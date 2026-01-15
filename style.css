@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    background:linear-gradient(rgb(144, 32, 22), rgb(41, 41, 147)) ;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+.calculator{
+    background-color: rgb(28, 8, 8);
+    padding: 20px;
+    border-radius: 10px;
+}
+.container form input{
+
+    outline: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    box-shadow: 5px -5px 10px rgba(115, 105, 20, 0.14),0px 5px 20px rgba(0, 0, 0, 0.2);
+    background: transparent;
+    font-size: 20px;
+    margin: 10px;
+    cursor: pointer;
+    color: #fff;
+}
+form .display{
+    display: flex;
+    justify-content: flex-end;
+margin: 20px 0;
+}
+form .display input{
+    text-align: right;
+    flex: 1;
+    font-size: 45px;
+    box-shadow: none;
+}
+form input.equal{
+    width: 145px;
+}
+.calculator form .col{
+color: green;
+}
